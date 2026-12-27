@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pillow
+scikit-learn
+jupyter
+ipykernel
+huggingface_hub
